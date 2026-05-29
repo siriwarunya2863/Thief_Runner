@@ -1,0 +1,439 @@
+fileFormatVersion: 2
+guid: 47051f51efbaa5a4e8a3331002705672
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 755792100441257545
+    second: Screenshot_20260529_171114_Canva-removebg-preview_0
+  - first:
+      213: 7356528259811747061
+    second: Screenshot_20260529_171114_Canva-removebg-preview_1
+  - first:
+      213: 4843651404432787235
+    second: Screenshot_20260529_171114_Canva-removebg-preview_2
+  - first:
+      213: -2322294434857206173
+    second: Screenshot_20260529_171114_Canva-removebg-preview_3
+  - first:
+      213: 8555253381470334137
+    second: Screenshot_20260529_171114_Canva-removebg-preview_4
+  - first:
+      213: -4955332466032826977
+    second: Screenshot_20260529_171114_Canva-removebg-preview_5
+  - first:
+      213: 794920147137023231
+    second: Screenshot_20260529_171114_Canva-removebg-preview_6
+  - first:
+      213: 2735312962415080199
+    second: Screenshot_20260529_171114_Canva-removebg-preview_7
+  - first:
+      213: -5744837707490011229
+    second: Screenshot_20260529_171114_Canva-removebg-preview_8
+  - first:
+      213: 9129479403680929102
+    second: Screenshot_20260529_171114_Canva-removebg-preview_9
+  - first:
+      213: -8755566843078278609
+    second: Screenshot_20260529_171114_Canva-removebg-preview_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Screenshot_20260529_171114_Canva-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 214
+        width: 98
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946f8d639ec1d7a00800000000000000
+      internalID: 755792100441257545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Screenshot_20260529_171114_Canva-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 214
+        width: 109
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f4a33ac973a71660800000000000000
+      internalID: 7356528259811747061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Screenshot_20260529_171114_Canva-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 214
+        width: 45
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 327c9012a4b183340800000000000000
+      internalID: 4843651404432787235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Screenshot_20260529_171114_Canva-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 214
+        width: 84
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e387af38d85cfd0800000000000000
+      internalID: -2322294434857206173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Screenshot_20260529_171114_Canva-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 214
+        width: 83
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bcaffd6f9d5ab670800000000000000
+      internalID: 8555253381470334137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Screenshot_20260529_171114_Canva-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 81
+        width: 100
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f95272a606f1b3bb0800000000000000
+      internalID: -4955332466032826977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Screenshot_20260529_171114_Canva-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 80
+        width: 102
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc47e289af180b00800000000000000
+      internalID: 794920147137023231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Screenshot_20260529_171114_Canva-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 81
+        width: 99
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703b542a5a8c5f520800000000000000
+      internalID: 2735312962415080199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Screenshot_20260529_171114_Canva-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 81
+        width: 98
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7d9c0ea8c3640b0800000000000000
+      internalID: -5744837707490011229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Screenshot_20260529_171114_Canva-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 81
+        width: 85
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4595a8c52d62be70800000000000000
+      internalID: 9129479403680929102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Screenshot_20260529_171114_Canva-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 81
+        width: 99
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22812f585afd7680800000000000000
+      internalID: -8755566843078278609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Screenshot_20260529_171114_Canva-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 22
+        width: 703
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3578691f16aebc49bbc998a95bfaa9f
+      internalID: 975677045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d0292406a51b401428d5afc0669875d3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Screenshot_20260529_171114_Canva-removebg-preview_0: 755792100441257545
+      Screenshot_20260529_171114_Canva-removebg-preview_1: 7356528259811747061
+      Screenshot_20260529_171114_Canva-removebg-preview_10: -8755566843078278609
+      Screenshot_20260529_171114_Canva-removebg-preview_11: 975677045
+      Screenshot_20260529_171114_Canva-removebg-preview_2: 4843651404432787235
+      Screenshot_20260529_171114_Canva-removebg-preview_3: -2322294434857206173
+      Screenshot_20260529_171114_Canva-removebg-preview_4: 8555253381470334137
+      Screenshot_20260529_171114_Canva-removebg-preview_5: -4955332466032826977
+      Screenshot_20260529_171114_Canva-removebg-preview_6: 794920147137023231
+      Screenshot_20260529_171114_Canva-removebg-preview_7: 2735312962415080199
+      Screenshot_20260529_171114_Canva-removebg-preview_8: -5744837707490011229
+      Screenshot_20260529_171114_Canva-removebg-preview_9: 9129479403680929102
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

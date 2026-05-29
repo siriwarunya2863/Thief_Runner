@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8fd842f27a2deb4188fdaf0956d6f77, type: 3}
+  m_Name: Level3
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelID: 3
+  rows: 15
+  cols: 15
+  playerStartPosition: {x: 0, y: 0}
+  goalPosition: {x: 14, y: 14}
+  enemyPositions:
+  - {x: 3, y: 11}
+  - {x: 10, y: 11}
+  - {x: 11, y: 3}
+  - {x: 3, y: 3}
+  obstaclePositions:
+  - {x: 11, y: 14}
+  - {x: 11, y: 13}
+  - {x: 11, y: 12}
+  - {x: 13, y: 12}
+  - {x: 14, y: 12}
+  - {x: 14, y: 7}
+  - {x: 13, y: 7}
+  - {x: 12, y: 7}
+  - {x: 11, y: 7}
+  - {x: 10, y: 7}
+  - {x: 9, y: 7}
+  - {x: 8, y: 7}
+  - {x: 7, y: 7}
+  - {x: 6, y: 7}
+  - {x: 5, y: 7}
+  - {x: 5, y: 6}
+  - {x: 5, y: 5}
+  - {x: 5, y: 4}
+  - {x: 7, y: 4}
+  - {x: 7, y: 3}
+  - {x: 7, y: 2}
+  - {x: 7, y: 1}
+  - {x: 7, y: 0}
+  laserPositions:
+  - {x: 12, y: 12}
+  - {x: 6, y: 4}
+  keyPositions:
+  - {x: 13, y: 0}
+  policeMoveSpeed: 0.5
+  maxEnergy: 60

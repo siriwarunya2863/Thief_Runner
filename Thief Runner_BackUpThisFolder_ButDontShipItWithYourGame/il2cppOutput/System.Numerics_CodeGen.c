@@ -1,0 +1,73 @@
+﻿#include "pch-c.h"
+
+
+#include "codegen/il2cpp-codegen-metadata.h"
+
+
+
+
+
+extern void Vector2_GetHashCode_mF3CF5C3F75750E04733B938EF7FEE8C3CE2C3E91 (void);
+extern void Vector2_Equals_mE217C9CBB718BC2969DC588B10802D255CEACCA9 (void);
+extern void Vector2_ToString_m19CA9203EA7A6805F294E2F8902D3238854B8085 (void);
+extern void Vector2_ToString_mEE2BE595DDC4D3A1188589B0271108F5D835CE43 (void);
+extern void Vector2_Equals_mF0CA6852169A68DA859F7279BCE0FE29C446225F (void);
+extern void HashHelpers_Combine_mA94C6B78FF8602DF43B2236B37E07EAD3E40861E (void);
+extern void HashHelpers__cctor_m093A42F233326EC4108E2E8ECCACB6B9F7C8D58C (void);
+extern void IntrinsicAttribute__ctor_m13ED82DECF448852B2E39C178637138A13A87459 (void);
+static Il2CppMethodPointer s_methodPointers[8] = 
+{
+	Vector2_GetHashCode_mF3CF5C3F75750E04733B938EF7FEE8C3CE2C3E91,
+	Vector2_Equals_mE217C9CBB718BC2969DC588B10802D255CEACCA9,
+	Vector2_ToString_m19CA9203EA7A6805F294E2F8902D3238854B8085,
+	Vector2_ToString_mEE2BE595DDC4D3A1188589B0271108F5D835CE43,
+	Vector2_Equals_mF0CA6852169A68DA859F7279BCE0FE29C446225F,
+	HashHelpers_Combine_mA94C6B78FF8602DF43B2236B37E07EAD3E40861E,
+	HashHelpers__cctor_m093A42F233326EC4108E2E8ECCACB6B9F7C8D58C,
+	IntrinsicAttribute__ctor_m13ED82DECF448852B2E39C178637138A13A87459,
+};
+extern void Vector2_GetHashCode_mF3CF5C3F75750E04733B938EF7FEE8C3CE2C3E91_AdjustorThunk (void);
+extern void Vector2_Equals_mE217C9CBB718BC2969DC588B10802D255CEACCA9_AdjustorThunk (void);
+extern void Vector2_ToString_m19CA9203EA7A6805F294E2F8902D3238854B8085_AdjustorThunk (void);
+extern void Vector2_ToString_mEE2BE595DDC4D3A1188589B0271108F5D835CE43_AdjustorThunk (void);
+extern void Vector2_Equals_mF0CA6852169A68DA859F7279BCE0FE29C446225F_AdjustorThunk (void);
+static Il2CppTokenAdjustorThunkPair s_adjustorThunks[5] = 
+{
+	{ 0x06000001, Vector2_GetHashCode_mF3CF5C3F75750E04733B938EF7FEE8C3CE2C3E91_AdjustorThunk },
+	{ 0x06000002, Vector2_Equals_mE217C9CBB718BC2969DC588B10802D255CEACCA9_AdjustorThunk },
+	{ 0x06000003, Vector2_ToString_m19CA9203EA7A6805F294E2F8902D3238854B8085_AdjustorThunk },
+	{ 0x06000004, Vector2_ToString_mEE2BE595DDC4D3A1188589B0271108F5D835CE43_AdjustorThunk },
+	{ 0x06000005, Vector2_Equals_mF0CA6852169A68DA859F7279BCE0FE29C446225F_AdjustorThunk },
+};
+static const int32_t s_InvokerIndices[8] = 
+{
+	15910,
+	8664,
+	15982,
+	4667,
+	8873,
+	22766,
+	28370,
+	16227,
+};
+IL2CPP_EXTERN_C const Il2CppCodeGenModule g_System_Numerics_CodeGenModule;
+const Il2CppCodeGenModule g_System_Numerics_CodeGenModule = 
+{
+	"System.Numerics.dll",
+	8,
+	s_methodPointers,
+	5,
+	s_adjustorThunks,
+	s_InvokerIndices,
+	0,
+	NULL,
+	0,
+	NULL,
+	0,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+};
